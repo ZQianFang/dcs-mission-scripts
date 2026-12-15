@@ -1,4 +1,3 @@
-<img width="3838" height="1010" alt="image" src="https://github.com/user-attachments/assets/144a5ac2-6096-4757-99ef-6c1f4d8f47d6" /># dcs-mission-scripts
 新手向的 DCS World 任务脚本，简单实用、易于上手。 | Beginner-friendly DCS mission scripts — simple, lightweight, and easy to pick up.
 
 # DCS World 高加索简易起降任务脚本
